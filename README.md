@@ -1,86 +1,93 @@
-# 👋 Hi, I'm Sebastian Carvalho Salazar!
+# Hi, I'm Sebastian Carvalho Salazar 👋
 
-### Machine Learning Engineer 🤖 | 🎧 Sound Engineer | 🧠 Data Scientist
+**Machine Learning Engineer · MLOps · DSP & Audio Engineer** — Medellín, Colombia 🇨🇴
 
----
+I build machine learning systems that run in production and stay reliable over time.
+I have 5+ years of experience shipping models in e-commerce, fintech, health tech and IoT.
+I am a sound engineer by training, so signal processing is at the core of how I work:
+from real-time audio algorithms to anomaly detection on sensor data.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-FF8C00?style=for-the-badge&logo=mathworks&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFAA00?style=for-the-badge&logo=huggingface&logoColor=white)
-![MLFlow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Weights & Biases](https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black)
-![Prefect](https://img.shields.io/badge/Prefect-273346?style=for-the-badge&logo=prefect&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![JUCE](https://img.shields.io/badge/JUCE-8A2BE2?style=for-the-badge&logo=juce&logoColor=white)
-![Ruby on Rails](https://img.shields.io/badge/Ruby%20on%20Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white)
-
-![Natural Language Processing](https://img.shields.io/badge/NLP-FF6F00?style=for-the-badge&logo=python&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Transfer Learning](https://img.shields.io/badge/Transfer%20Learning-FFAA00?style=for-the-badge&logo=huggingface&logoColor=white)
-![Digital Signal Processing](https://img.shields.io/badge/DSP-008080?style=for-the-badge&logo=signal&logoColor=white)
-![Fourier Transform](https://img.shields.io/badge/Fourier%20Transform-FF6F00?style=for-the-badge&logo=mathworks&logoColor=white)
-![Wavelet Transform](https://img.shields.io/badge/Wavelet%20Transform-4CAF50?style=for-the-badge&logo=wave&logoColor=white)
-![Audio Processing](https://img.shields.io/badge/Audio%20Processing-008080?style=for-the-badge&logo=soundcloud&logoColor=white)
-![Signal Filtering](https://img.shields.io/badge/Signal%20Filtering-4B0082?style=for-the-badge&logo=soundcloud&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sebastian--carvalho-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastian-carvalho)
 
 ---
 
-### 🌍 Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastian-carvalho)
+## What I do
+
+- 🚀 **Production ML & MLOps** — I deploy and maintain models on an ML platform: input validation, scoring
+  pipelines, versioning and documentation (RFCs and ADRs). I keep 20+ production models secure and up to date.
+- 📉 **Monitoring & drift** — I detect drift with PSI/CSI and with domain-classifier methods. I automated
+  segmented SHAP explainability so it works for any model in a domain, not just one.
+- 🧩 **Foundation-model embeddings** — I took embeddings from proof of concept to standard production features,
+  with drift checks and version control.
+- 🤖 **Generative AI for engineering teams** — RAG support agents, MCP server integrations and quality evaluation
+  with golden sets.
+- 🎧 **DSP & audio ML** — I led a real-time noise measurement algorithm for an IoT device that was certified as a
+  **Class 1 sound level meter**. I have also built ML for respiratory health from acoustic and accelerometer signals.
+- 🩺 **Clinical-grade validation** — patient-level cross-validation, PPV/NPV, likelihood ratios and Bland-Altman
+  analysis, aligned with FDA Good Machine Learning Practice.
 
 ---
 
-### 🛠️ Key Skills and Technologies:
-- **Machine Learning:** Supervised/unsupervised models, hyperparameter tuning, GridSearchCV, SVM, GradientBoosting.
-- **Deep Learning:** Neural networks with TensorFlow, PyTorch.
-- **Data Science:** Data analysis, feature engineering, data pipelines with Python (Pandas, NumPy, Scikit-learn).
-- **Deployment:** ML models in production using Flask, Docker, APIs.
-- **Languages:** Python, R, C++, MATLAB, SQL.
+## Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**dsp-anomaly-detection**](https://github.com/SebastianCarvalhoSalazar/dsp-anomaly-detection) | Real-time audiovisual anomaly detection. Wavelet and scattering features, online Isolation Forest with drift detection, audio + video late fusion, and Wav2Vec 2.0 / DINOv2 embeddings for similarity search. | Python · PyTorch · Kymatio · FAISS · FastAPI · React |
+| [**DirectivityTurntable**](https://github.com/SebastianCarvalhoSalazar/DirectivityTurntable) | Automated turntable that measures the directivity (polar patterns) of loudspeakers. Hexagonal architecture with contract and architecture tests. | Python · Arduino · pytest |
+| [**AcousticBeamforming**](https://github.com/SebastianCarvalhoSalazar/AcousticBeamforming) | Beamforming with compact loudspeaker arrays to create zones of private sound and silence, based on a research paper. | MATLAB · DSP |
+| [**OpenSource-ML-HousingAPI**](https://github.com/SebastianCarvalhoSalazar/OpenSource-ML-HousingAPI) | End-to-end MLOps project: reproducible pipelines, experiment tracking, REST API, UI and monitoring. | MLflow · FastAPI · Streamlit · Docker |
+| [**Sentiment-Binary-Classifier-MLops-Pipeline**](https://github.com/SebastianCarvalhoSalazar/Sentiment-Binary-Classifier-MLops-Pipeline) | Sentiment classification with automatic retraining and drift monitoring. | Airflow · MLflow · Evidently · FastAPI · Docker |
+| [**AutoencoderMetroAnomalyApp**](https://github.com/SebastianCarvalhoSalazar/AutoencoderMetroAnomalyApp) | Time-series anomaly detection on Medellín Metro ridership with autoencoders. | TensorFlow · Streamlit |
+
+🎛️ **Audio plugins (C++ / JUCE):**
+[WavetableSynthesis](https://github.com/SebastianCarvalhoSalazar/WavetableSynthesis) ·
+[8BandEQ](https://github.com/SebastianCarvalhoSalazar/8BandEQ) ·
+[RealTimeConvolver](https://github.com/SebastianCarvalhoSalazar/RealTimeConvolver) ·
+[ReverberationT60](https://github.com/SebastianCarvalhoSalazar/ReverberationT60)
+
+🔊 **Acoustics research (MATLAB):**
+[AcousticSourceModeling](https://github.com/SebastianCarvalhoSalazar/AcousticSourceModeling) ·
+[VibrationModes](https://github.com/SebastianCarvalhoSalazar/VibrationModes) ·
+[FDTD](https://github.com/SebastianCarvalhoSalazar/FDTD)
 
 ---
 
-## 💼 Professional Experience:
+## Tech stack
 
-- **Credit Risk Models Developer**: Led the successful implementation of predictive models for credit risk evaluation, including incurred and expected loss models, improving the company’s ability to manage and forecast financial risk.
+**ML & GenAI**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
-- **Real-time Noise Measurement Algorithm Developer**: Designed and implemented a real-time algorithm for noise level measurement, utilizing IoT technology, and achieving Class 1 sound level meter certification.
+**MLOps & serving**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-- **Web Scraping and Data Analysis Lead**: Developed advanced scraping algorithms and utilized graph-based data visualization to enhance marketing decision-making and data completeness.
+**Cloud & data**
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+**DSP & audio**
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square&logo=mathworks&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JUCE](https://img.shields.io/badge/JUCE-8DC63F?style=flat-square&logo=juce&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![Wavelets](https://img.shields.io/badge/Wavelets%20%26%20Scattering-008080?style=flat-square)
 
 ---
 
-### 🌟 Featured Projects:
-- [**Spark-NLP-Bank-Complaints-Classification**](https://github.com/SebastianCarvalhoSalazar/Spark-NLP-Bank-Complaints-Classification): This repository focuses on classifying customer complaints related to various banking products using Spark NLP. It includes natural language processing techniques, classification models, and advanced hyperparameter optimization.
-- [**Happiness Prediction**](https://github.com/SebastianCarvalhoSalazar/HappinessPrediction): Predicting happiness using classification models and advanced hyperparameter optimization.
-- [**GraphInsight**](https://github.com/SebastianCarvalhoSalazar/GraphInsight): GraphInsight is a recommendation system that uses a bipartite graph to link users and products based on their interactions. By calculating user similarities, it recommends products using Python libraries like Pandas and NetworkX, leveraging a synthetic dataset for experimentation.
+## Education
 
----
-
-### 📊 My GitHub Stats & 📈 Top Languages:
-
-| GitHub Stats | Top Languages |
-| --- | --- |
-| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SebastianCarvalhoSalazar&show_icons=true&theme=radical) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SebastianCarvalhoSalazar&layout=compact&theme=radical) |
-
----
-
-### 🎓 Certifications:
-
-- **Platzi Profile**: [Sebastian Carvalho](https://platzi.com/p/sebastian-carvalho/)
-
+- 🎓 **M.Sc. in Data Science and Analytics**
+- 🎧 **B.Eng. in Sound Engineering**

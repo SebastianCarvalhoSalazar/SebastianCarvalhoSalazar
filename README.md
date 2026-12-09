@@ -34,10 +34,28 @@ from real-time audio algorithms to anomaly detection on sensor data.
 |---|---|---|
 | [**dsp-anomaly-detection**](https://github.com/SebastianCarvalhoSalazar/dsp-anomaly-detection) | Real-time audiovisual anomaly detection. Wavelet and scattering features, online Isolation Forest with drift detection, audio + video late fusion, and Wav2Vec 2.0 / DINOv2 embeddings for similarity search. | Python · PyTorch · Kymatio · FAISS · FastAPI · React |
 | [**DirectivityTurntable**](https://github.com/SebastianCarvalhoSalazar/DirectivityTurntable) | Automated turntable that measures the directivity (polar patterns) of loudspeakers. Hexagonal architecture with contract and architecture tests. | Python · Arduino · pytest |
-| [**AcousticBeamforming**](https://github.com/SebastianCarvalhoSalazar/AcousticBeamforming) | Beamforming with compact loudspeaker arrays to create zones of private sound and silence, based on a research paper. | MATLAB · DSP |
 | [**OpenSource-ML-HousingAPI**](https://github.com/SebastianCarvalhoSalazar/OpenSource-ML-HousingAPI) | End-to-end MLOps project: reproducible pipelines, experiment tracking, REST API, UI and monitoring. | MLflow · FastAPI · Streamlit · Docker |
 | [**Sentiment-Binary-Classifier-MLops-Pipeline**](https://github.com/SebastianCarvalhoSalazar/Sentiment-Binary-Classifier-MLops-Pipeline) | Sentiment classification with automatic retraining and drift monitoring. | Airflow · MLflow · Evidently · FastAPI · Docker |
 | [**AutoencoderMetroAnomalyApp**](https://github.com/SebastianCarvalhoSalazar/AutoencoderMetroAnomalyApp) | Time-series anomaly detection on Medellín Metro ridership with autoencoders. | TensorFlow · Streamlit |
+
+🔊 **Electroacoustic simulation suite (Python):** three repositories that form one chain, from
+loudspeaker physics validated against measurements to array filter design and an interactive simulator.
+
+```mermaid
+flowchart LR
+  ASM["<b>AcousticSourceModeling</b><br/>loudspeaker and duct physics"]
+  ABF["<b>AcousticBeamforming</b><br/>sound-zone filter design"]
+  SIM["<b>ElectroacousticSimulator</b><br/>interactive web app"]
+  ASM -- "source bank file (.npz v1)" --> ABF
+  ASM -- "Python API" --> SIM
+  ABF -- "Python API" --> SIM
+```
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**AcousticSourceModeling**](https://github.com/SebastianCarvalhoSalazar/AcousticSourceModeling) | Thiele–Small loudspeaker, lossy duct and Thévenin source models checked against impedance and pressure measurements; Monte Carlo banks of real, varying drivers. Started as a sound-engineering thesis (2020, with F. Carvajal Sánchez; the MATLAB code is archived in `legacy/`). | Python · NumPy · SciPy · pytest |
+| [**AcousticBeamforming**](https://github.com/SebastianCarvalhoSalazar/AcousticBeamforming) | Sound-zone filter design for compact loudspeaker arrays (robust pressure matching, Tikhonov, acoustic contrast control) designed to keep working when drivers differ from unit to unit. Based on a research paper. | Python · NumPy · SciPy · pytest |
+| [**ElectroacousticSimulator**](https://github.com/SebastianCarvalhoSalazar/ElectroacousticSimulator) | Interactive simulator built on the two packages: loudspeaker, tube and array pages with the measurements overlaid. | Python · Streamlit · Plotly |
 
 🎛️ **Audio plugins (C++ / JUCE):**
 [WavetableSynthesis](https://github.com/SebastianCarvalhoSalazar/WavetableSynthesis) ·
@@ -46,7 +64,6 @@ from real-time audio algorithms to anomaly detection on sensor data.
 [ReverberationT60](https://github.com/SebastianCarvalhoSalazar/ReverberationT60)
 
 🔊 **Acoustics research (MATLAB):**
-[AcousticSourceModeling](https://github.com/SebastianCarvalhoSalazar/AcousticSourceModeling) ·
 [VibrationModes](https://github.com/SebastianCarvalhoSalazar/VibrationModes) ·
 [FDTD](https://github.com/SebastianCarvalhoSalazar/FDTD)
 
